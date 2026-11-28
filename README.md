@@ -1,0 +1,5 @@
+# Git commit date demo
+
+This repository demonstrates Git author and committer timestamps. The entries below are synthetic.
+
+- 2026-11-28
